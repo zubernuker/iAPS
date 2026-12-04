@@ -177,13 +177,18 @@ enum DataTable {
             case .carbs:
                 return .loopYellow
             case .bolus:
-                return Color.insulin
+                if isSMB ?? false {
+                    return Color.insulin   
+                }else{
+                    return Color.blue
+                }
             case .tempBasal:
                 return Color.insulin.opacity(0.4)
             case .resume,
-                 .suspend,
-                 .tempTarget:
+                 .suspend:
                 return .loopGray
+            case .tempTarget:
+                return Color.indigo
             }
         }
 
