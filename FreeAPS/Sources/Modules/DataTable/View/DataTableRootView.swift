@@ -238,7 +238,7 @@ extension DataTable {
             VStack {
                 if item.type == .carbs, let meal = filtered(id: item.id) {
                     HStack {
-                        Image(systemName: "fork.knife.circle.fill").foregroundStyle(Color.loopYellow)
+                        Image(systemName: "circle.fill").foregroundStyle(Color.loopYellow)
 
                         if let note = meal.note, !note.isEmpty {
                             Text(note)
