@@ -249,14 +249,6 @@ extension AddCarbs {
                     savePresetButton
                 }
 
-                if state.carbs > 0,
-                   let profile = state.id,
-                   profile != "None",
-                   state.carbsRequired != nil
-                {
-                    hypoTreatmentSection
-                }
-
                 continueSection
             }
             .sheet(isPresented: $presentPresets) {
