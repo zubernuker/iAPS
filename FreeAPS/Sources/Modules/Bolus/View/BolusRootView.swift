@@ -127,7 +127,8 @@ extension Bolus {
                                 value: $state.amount,
                                 formatter: formatter,
                                 autofocus: true,
-                                cleanInput: true
+                                cleanInput: true,
+                                liveEditing: true
                             )
                             Text("U").foregroundColor(.secondary)
                         }
