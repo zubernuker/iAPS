@@ -180,7 +180,7 @@ enum DataTable {
                 if isSMB ?? false {
                     return Color.insulin   
                 }else{
-                    return Color.LoopGreen
+                    return .loopGreen
                 }
             case .tempBasal:
                 return Color.insulin.opacity(0.4)
